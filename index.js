@@ -3,6 +3,7 @@ const app = express();
 const port = 3020;
 
 app.get("/", (req, res) => {
+    var a = 1;
     res.send("Hello World!");
 });
 
