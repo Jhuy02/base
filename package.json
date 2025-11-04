@@ -1,0 +1,29 @@
+{
+    "name": "base",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "start": "nodemon --inspect index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Jhuy02/nodejs_base.git"
+    },
+    "keywords": [
+        "nodejs"
+    ],
+    "author": "Jhuy",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/Jhuy02/nodejs_base/issues"
+    },
+    "homepage": "https://github.com/Jhuy02/nodejs_base#readme",
+    "dependencies": {
+        "express": "^5.1.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.10"
+    }
+}
